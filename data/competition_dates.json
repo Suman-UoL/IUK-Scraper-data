@@ -10276,5 +10276,35 @@
   "milestone_label": "Project start by",
   "milestone_date": "1 June 2027",
   "position": 7
+ },
+ {
+  "competition_id": 2627,
+  "milestone_label": "Competition opens",
+  "milestone_date": "1 December 2026",
+  "position": 0
+ },
+ {
+  "competition_id": 2627,
+  "milestone_label": "Online briefing event: register to attend (Briefing slides will be available to download from Supporting Information after the event)",
+  "milestone_date": "7 December 2026",
+  "position": 1
+ },
+ {
+  "competition_id": 2627,
+  "milestone_label": "Competition closes",
+  "milestone_date": "3 February 2027 11:00am",
+  "position": 2
+ },
+ {
+  "competition_id": 2627,
+  "milestone_label": "Applicants notified",
+  "milestone_date": "17 March 2027",
+  "position": 3
+ },
+ {
+  "competition_id": 2627,
+  "milestone_label": "Projects must not start before",
+  "milestone_date": "1 June 2027",
+  "position": 4
  }
 ]

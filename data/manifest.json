@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-11-30T18:51:42+00:00",
+ "generated_at": "2026-12-02T01:50:27+00:00",
  "tables": {
   "competitions": {
-   "rows": 253,
+   "rows": 254,
    "description": "One row per competition: headline facts"
   },
   "competition_dates": {
-   "rows": 1713,
+   "rows": 1718,
    "description": "Every milestone per competition, in page order"
   },
   "competition_changes": {
-   "rows": 160,
+   "rows": 162,
    "description": "Detected edits to open competitions (old vs new value)"
   },
   "competition_labels": {
-   "rows": 253,
+   "rows": 254,
    "description": "Rule based call type label per competition (derived, rebuilt daily)"
   },
   "competition_demand": {
-   "rows": 253,
+   "rows": 254,
    "description": "Number of applications section copied word for word (rule based, rebuilt daily)"
   },
   "competition_ai_fields": {
-   "rows": 253,
+   "rows": 254,
    "description": "LLM extraction payloads (raw JSON string per competition)"
   },
   "competition_academic": {
-   "rows": 253,
+   "rows": 254,
    "description": "Flattened academic eligibility fields (LLM extracted, derived)"
   }
  }

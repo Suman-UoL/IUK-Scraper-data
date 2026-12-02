@@ -5817,5 +5817,28 @@
   "demand_notes": "An SME, academic or RTO can only lead on one application. Any further applications by the same organisation as lead will be made ineligible.\n\nAn SME, academic or RTO that is leading an application can be included as a collaborator in two further applications and if not leading, can collaborate in any number of applications.\n\nA business, academic institution, RTO, charity, not for profit or public sector organisation, or business can collaborate in any number of applications.\n\nYou can apply to both strands of the AI Hardware competition. Each application must be for a different project. The same project cannot receive funding through more than one strand.",
   "model_version": "claude-sonnet-5:academic_v4",
   "extracted_at": "2026-11-25T17:00:51+00:00"
+ },
+ {
+  "competition_id": 2627,
+  "max_funding_gbp": 500000,
+  "max_funding_basis": "grant",
+  "academic_role": "Lead",
+  "research_participation_cap_pct": 60,
+  "single_partner_cap_pct": 70,
+  "max_academic_funding_gbp": 300000,
+  "demand_management": "An eligible organisation can only lead on one application and only the first application they submit will be accepted.",
+  "demand_management_flag": "Red",
+  "demand_management_reason": "Restricts organisations to leading only one application; academic_role here is Lead, so this directly limits academic institutions.",
+  "confidence": 0.9,
+  "notes": "Phase 1 allows any organisation type, including academic institutions, to lead; no total project cost range given, so grant funding request figure used.",
+  "evidence_max_funding": "have a grant funding request of between £100,000 and £500,000",
+  "evidence_role": "your organisation must be one of the following UK registered organisations: business of any size, academic institution",
+  "evidence_cap": "research organisations undertaking non-economic activity as part of the project can share up to 60% of the total eligible project costs",
+  "demand_section_found": 1,
+  "demand_has_limit": 1,
+  "demand_check": "Yes",
+  "demand_notes": "An eligible organisation can only lead on one application and only the first application they submit will be accepted. Any subsequent applications from the same organisation will be marked as ineligible.\n\nAn eligible organisation that is leading an application can be included as a collaborator in two further applications and if not leading, can collaborate in any number of applications.",
+  "model_version": "claude-sonnet-5:academic_v4",
+  "extracted_at": "2026-12-02T01:50:21+00:00"
  }
 ]
