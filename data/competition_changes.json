@@ -1294,5 +1294,53 @@
   "old_value": "open",
   "new_value": "closed",
   "detected_at": "2026-12-02T01:49:12+00:00"
+ },
+ {
+  "id": 163,
+  "competition_id": 2560,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:44:43+00:00"
+ },
+ {
+  "id": 164,
+  "competition_id": 2571,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:44:47+00:00"
+ },
+ {
+  "id": 165,
+  "competition_id": 2572,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:44:51+00:00"
+ },
+ {
+  "id": 166,
+  "competition_id": 2580,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:44:54+00:00"
+ },
+ {
+  "id": 167,
+  "competition_id": 2596,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:45:02+00:00"
+ },
+ {
+  "id": 168,
+  "competition_id": 2602,
+  "field": "status",
+  "old_value": "open",
+  "new_value": "closed",
+  "detected_at": "2026-12-03T06:45:16+00:00"
  }
 ]
