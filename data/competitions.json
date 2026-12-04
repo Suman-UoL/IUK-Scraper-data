@@ -2610,7 +2610,7 @@
   "funding_type": "Grant",
   "project_size": "UK partners grant funding request can be between £100,000 and £900,000 per project.",
   "first_seen_at": "2026-09-17T13:54:03+00:00",
-  "last_scraped_at": "2026-12-03T06:44:39+00:00"
+  "last_scraped_at": "2026-12-04T14:34:00+00:00"
  },
  {
   "competition_id": 2527,
@@ -3013,7 +3013,7 @@
   "funding_type": "Grant",
   "project_size": "UK applicants can apply for total grant of up to £600,000 for each project.",
   "first_seen_at": "2026-10-05T14:09:20+00:00",
-  "last_scraped_at": "2026-12-03T06:44:58+00:00"
+  "last_scraped_at": "2026-12-04T14:34:04+00:00"
  },
  {
   "competition_id": 2587,
@@ -3091,7 +3091,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £100,000 and £200,000.",
   "first_seen_at": "2026-10-06T13:06:33+00:00",
-  "last_scraped_at": "2026-12-03T06:45:05+00:00"
+  "last_scraped_at": "2026-12-04T14:34:08+00:00"
  },
  {
   "competition_id": 2598,
@@ -3104,7 +3104,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £100,000 and £200,000.",
   "first_seen_at": "2026-10-06T13:06:37+00:00",
-  "last_scraped_at": "2026-12-03T06:45:09+00:00"
+  "last_scraped_at": "2026-12-04T14:34:11+00:00"
  },
  {
   "competition_id": 2599,
@@ -3117,7 +3117,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £100,000 and £200,000.",
   "first_seen_at": "2026-10-06T13:06:41+00:00",
-  "last_scraped_at": "2026-12-03T06:45:13+00:00"
+  "last_scraped_at": "2026-12-04T14:34:15+00:00"
  },
  {
   "competition_id": 2600,
@@ -3156,7 +3156,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total project costs must be between £1 million and £5 million.",
   "first_seen_at": "2026-10-22T11:29:49+00:00",
-  "last_scraped_at": "2026-12-03T06:45:20+00:00"
+  "last_scraped_at": "2026-12-04T14:34:18+00:00"
  },
  {
   "competition_id": 2605,
@@ -3169,7 +3169,7 @@
   "funding_type": "Knowledge Transfer Partnership (KTP)",
   "project_size": "Applicants should develop projects that can be delivered within 24 months. Longer projects up to a maximum of 36 months may be supported where applicants clearly justify the need for an extended duration.",
   "first_seen_at": "2026-10-19T12:42:27+00:00",
-  "last_scraped_at": "2026-12-03T06:45:24+00:00"
+  "last_scraped_at": "2026-12-04T14:34:22+00:00"
  },
  {
   "competition_id": 2606,
@@ -3182,7 +3182,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £2.5 million and £5 million. Within a consortium, a single enterprise cannot request more than £3 million in grant funding from this competition.",
   "first_seen_at": "2026-10-26T12:36:03+00:00",
-  "last_scraped_at": "2026-12-03T06:45:27+00:00"
+  "last_scraped_at": "2026-12-04T14:34:25+00:00"
  },
  {
   "competition_id": 2608,
@@ -3195,7 +3195,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £200,000 and £750,000.",
   "first_seen_at": "2026-10-26T12:36:06+00:00",
-  "last_scraped_at": "2026-12-03T06:45:31+00:00"
+  "last_scraped_at": "2026-12-04T14:34:28+00:00"
  },
  {
   "competition_id": 2609,
@@ -3208,7 +3208,7 @@
   "funding_type": "Grant",
   "project_size": "UK partners grant funding request can be between £250,000 and £400,000 per project.",
   "first_seen_at": "2026-11-02T15:17:07+00:00",
-  "last_scraped_at": "2026-12-03T06:45:35+00:00"
+  "last_scraped_at": "2026-12-04T14:34:32+00:00"
  },
  {
   "competition_id": 2610,
@@ -3221,7 +3221,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £2.5 million and £20 million. Your project’s total eligible costs must be over £5 million.",
   "first_seen_at": "2026-11-04T14:06:03+00:00",
-  "last_scraped_at": "2026-12-03T06:45:39+00:00"
+  "last_scraped_at": "2026-12-04T14:34:36+00:00"
  },
  {
   "competition_id": 2613,
@@ -3234,7 +3234,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £2 million and £7.5 million. Under RD&I Streamlined Route rules, no more than £3 million grant funding can be awarded to a single enterprise in one competition.",
   "first_seen_at": "2026-11-10T14:38:47+00:00",
-  "last_scraped_at": "2026-12-03T06:45:42+00:00"
+  "last_scraped_at": "2026-12-04T14:34:39+00:00"
  },
  {
   "competition_id": 2616,
@@ -3247,7 +3247,7 @@
   "funding_type": "Investor Partnerships",
   "project_size": "Your project’s total costs will depend on your research category and must be between £50,000 and £300,000 for feasibility studies, £100,000 and £1 million for industrial research, £250,000 and £2 million for experimental development.",
   "first_seen_at": "2026-10-31T11:58:07+00:00",
-  "last_scraped_at": "2026-12-03T06:45:46+00:00"
+  "last_scraped_at": "2026-12-04T14:34:43+00:00"
  },
  {
   "competition_id": 2620,
@@ -3260,7 +3260,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £5.5 million and £7 million.",
   "first_seen_at": "2026-11-16T15:21:20+00:00",
-  "last_scraped_at": "2026-12-03T06:45:49+00:00"
+  "last_scraped_at": "2026-12-04T14:34:46+00:00"
  },
  {
   "competition_id": 2623,
@@ -3273,7 +3273,7 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £100,000 to £500,000 for Phase 1 feasibility studies in financial year 2027 and 2028, with progression to Phase 2 prototyping up to £3 million.",
   "first_seen_at": "2026-11-23T17:46:19+00:00",
-  "last_scraped_at": "2026-12-03T06:45:53+00:00"
+  "last_scraped_at": "2026-12-04T14:34:49+00:00"
  },
  {
   "competition_id": 2624,
@@ -3286,7 +3286,20 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £1 million to £3 million for prototyping projects in financial year 2027 and 2028 to financial year 2029 and 2030.",
   "first_seen_at": "2026-11-23T17:46:22+00:00",
-  "last_scraped_at": "2026-12-03T06:45:57+00:00"
+  "last_scraped_at": "2026-12-04T14:34:53+00:00"
+ },
+ {
+  "competition_id": 2625,
+  "uuid": "e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+  "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2625/overview/e0d8552f-b8a5-4435-98fd-a9fe8821ead3",
+  "title": "Full ADOPT Grant: Round 11",
+  "status": "open",
+  "opens_date": "3 December 2026",
+  "closes_date": "3 February 2027 11:00am",
+  "funding_type": "Grant",
+  "project_size": "Your project’s total eligible costs must be between £50,000 and £200,000.",
+  "first_seen_at": "2026-12-04T14:34:00+00:00",
+  "last_scraped_at": "2026-12-04T14:34:56+00:00"
  },
  {
   "competition_id": 2627,
@@ -3299,6 +3312,6 @@
   "funding_type": "Grant",
   "project_size": "Your project’s total eligible grant funding request must be between £100,000 and £500,000.",
   "first_seen_at": "2026-12-02T01:48:50+00:00",
-  "last_scraped_at": "2026-12-03T06:46:00+00:00"
+  "last_scraped_at": "2026-12-04T14:35:00+00:00"
  }
 ]
