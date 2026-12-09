@@ -10342,5 +10342,59 @@
   "milestone_label": "Projects must not start before",
   "milestone_date": "1 June 2027",
   "position": 4
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Competition opens",
+  "milestone_date": "9 December 2026",
+  "position": 0
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Online briefing event at 1 pm: register to attend Briefing slides will be available to download from Supporting Information after the event",
+  "milestone_date": "11 December 2026",
+  "position": 1
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Competition closes",
+  "milestone_date": "17 February 2027 11:00am",
+  "position": 2
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Conditional invite to pitch",
+  "milestone_date": "22 March 2027",
+  "position": 3
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Applicants notified",
+  "milestone_date": "22 March 2027",
+  "position": 4
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Pitch confirmation",
+  "milestone_date": "16 April 2027",
+  "position": 5
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Pitch panel starts",
+  "milestone_date": "11 May 2027",
+  "position": 6
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Pitch panel ends",
+  "milestone_date": "28 May 2027",
+  "position": 7
+ },
+ {
+  "competition_id": 2638,
+  "milestone_label": "Meeting with Account management team by",
+  "milestone_date": "24 June 2027",
+  "position": 8
  }
 ]
