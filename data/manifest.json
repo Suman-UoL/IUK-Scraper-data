@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:07:11+00:00",
+ "generated_at": "2026-12-16T16:56:46+00:00",
  "tables": {
   "competitions": {
    "rows": 256,
@@ -10,7 +10,7 @@
    "description": "Every milestone per competition, in page order"
   },
   "competition_changes": {
-   "rows": 185,
+   "rows": 189,
    "description": "Detected edits to open competitions (old vs new value)"
   },
   "competition_labels": {
