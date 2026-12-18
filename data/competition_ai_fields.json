@@ -1530,6 +1530,12 @@
   "extracted_at": "2026-12-02T01:50:21+00:00"
  },
  {
+  "competition_id": 2637,
+  "payload_json": "{\"max_funding_gbp\": 250000, \"max_funding_basis\": \"grant\", \"academic_role\": \"Subcontractor\", \"research_participation_cap_pct\": null, \"single_partner_cap_pct\": null, \"demand_management\": \"An eligible government research organisation can lead on any number of applications. There must not be multiple applications to develop the same Knowledge Asset in the same call.\", \"demand_management_flag\": \"Green\", \"demand_management_reason\": \"The stated restriction applies to the Lead role; academic_role here is Subcontractor, so it does not touch universities.\", \"evidence\": {\"max_funding\": \"have a total grant funding request between £50,000 and £250,000\", \"academic_role\": \"be a Public Sector Research Establishment (PRSE), UKRI wholly owned institute or other public sector bodies\", \"research_cap\": null}, \"confidence\": 0.7, \"notes\": \"Lead organisation is restricted to PSREs, UKRI institutes, or qualifying public sector bodies, which typically excludes standard universities; universities can still participate as Subcontractors since that route is explicitly open.\", \"max_academic_funding_gbp\": null, \"usage\": {\"in\": 6656, \"out\": 930}}",
+  "model_version": "claude-sonnet-5:academic_v4",
+  "extracted_at": "2026-12-18T12:20:25+00:00"
+ },
+ {
   "competition_id": 2638,
   "payload_json": "{\"max_funding_gbp\": null, \"max_funding_basis\": null, \"academic_role\": \"Not eligible\", \"research_participation_cap_pct\": null, \"single_partner_cap_pct\": null, \"demand_management\": \"An eligible business can only submit one application. Any subsequent applications from the same organisation will be marked as ineligible.\", \"demand_management_flag\": \"Green\", \"demand_management_reason\": \"The one-application limit applies to SME lead applicants only; academic institutions have no eligible role in this pilot.\", \"evidence\": {\"max_funding\": null, \"academic_role\": \"This pilot is open to single SME business applicants only.\", \"research_cap\": null}, \"confidence\": 0.9, \"notes\": \"This is an SME-only business support pilot with no direct project funding and no stated partner or subcontractor route for research organisations, so universities have no eligible participation route.\", \"max_academic_funding_gbp\": null, \"usage\": {\"in\": 6488, \"out\": 1176}}",
   "model_version": "claude-sonnet-5:academic_v4",
